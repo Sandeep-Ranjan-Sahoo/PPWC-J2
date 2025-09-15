@@ -1,0 +1,38 @@
+#include <stdio.h>
+#include <stdbool.h> // For bool type (C99)
+#include <float.h>   // For float limits
+
+int main() {
+    // Integer types
+    int a = 10;
+    short b = -32768;
+    long c = 1000000L;
+
+    // Character types
+    char ch = 'A';
+    
+
+    // Floating-point types
+    float f = 3.14f;
+    double df = 3.1415926535;
+
+    // Boolean type (C99 and later)
+    bool flag = true;
+
+  
+    // Printing values
+    printf("int: %d\n", a);
+    printf("short: %hd\n", b);
+    printf("long: %ld\n", c);
+
+    
+
+    printf("char: %c\n", ch);
+
+    printf("float: %f\n", f);
+    printf("double: %lf\n", df);
+
+    printf("bool: %s\n", flag ? "true" : "false");
+
+    return 0;
+}
